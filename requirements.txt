@@ -1,0 +1,7 @@
+langchain-google-genai
+langgraph
+langgraph-supervisor
+pydantic
+python-dotenv
+tavily-python
+langsmith 
